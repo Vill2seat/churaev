@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react';
 import { fileURLToPath, URL } from 'node:url';
 
 export default defineConfig({
+  base: process.env.GITHUB_ACTIONS ? '/site_churaev/' : '/',
   plugins: [react()],
   resolve: {
     alias: {

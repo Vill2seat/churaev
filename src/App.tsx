@@ -116,6 +116,9 @@ const metrics = [
   { value: '50', label: 'заявок в день', detail: 'опыт в технической поддержке', tone: 'mint' },
 ];
 
+const cvPath = `${import.meta.env.BASE_URL}Evgenij_Curaev_CV_Project_Manager_hirify.pdf`;
+const photoPath = `${import.meta.env.BASE_URL}f-studio-29-optimized.jpg`;
+
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [openExperience, setOpenExperience] = useState(0);
@@ -187,7 +190,7 @@ function App() {
               {item.label}
             </a>
           ))}
-          <a className="nav-download" href="/Evgenij_Curaev_CV_Project_Manager_hirify.pdf" download>
+          <a className="nav-download" href={cvPath} download>
             CV <Download size={15} strokeWidth={2.2} />
           </a>
         </nav>
@@ -216,7 +219,7 @@ function App() {
                 <a className="button button-primary" href="#experience">
                   Смотреть опыт <ArrowDownRight size={18} />
                 </a>
-                <a className="button button-ghost" href="/Evgenij_Curaev_CV_Project_Manager_hirify.pdf" download>
+                <a className="button button-ghost" href={cvPath} download>
                   Скачать CV <Download size={17} />
                 </a>
               </div>
@@ -230,7 +233,7 @@ function App() {
               <div className="hero-orbit orbit-one" />
               <div className="hero-orbit orbit-two" />
               <div className="portrait-frame">
-                <img src="/f-studio-29-optimized.jpg" alt="Евгений Чураев в студии" onError={(event) => { event.currentTarget.style.display = 'none'; }} />
+                <img src={photoPath} alt="Евгений Чураев в студии" onError={(event) => { event.currentTarget.style.display = 'none'; }} />
                 <div className="portrait-caption">
                   <span>01</span>
                   <span>Казань · Россия</span>
