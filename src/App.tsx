@@ -117,7 +117,7 @@ const metrics = [
 ];
 
 const cvPath = `${import.meta.env.BASE_URL}Evgenij_Curaev_CV_Project_Manager_hirify.pdf`;
-const photoPath = `${import.meta.env.BASE_URL}f-studio-29-optimized.jpg`;
+const photoPath = `${import.meta.env.BASE_URL}f-studio-29.jpg`;
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
